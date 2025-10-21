@@ -19,5 +19,6 @@ namespace Adel_Mostafa_0523056.DTOsFolder.CoachDTOsFolder
         [Required]
         public string Name { get; set; }
         public string City { get; set; }
+        //comment
     }
 }

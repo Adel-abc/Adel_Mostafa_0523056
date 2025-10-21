@@ -15,5 +15,6 @@ namespace Adel_Mostafa_0523056.DTOsFolder.CoachDTOsFolder
         public string Name { get; set; }
         public string City { get; set; }
         public int NumberOfTotalPlayers { get; set; }
+        //coment
     }
 }
